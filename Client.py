@@ -80,7 +80,7 @@ def client_program():
 
     # Botones
 
-    button = Button(frame_widget, text="Enviar", command=lambda : send_message(None, client_socket, username, text_widget, entry_widget))
+    button = Button(frame_widget, text=" Enviar", command=lambda : send_message(None, client_socket, username, text_widget, entry_widget))
     button.pack(padx=5, pady=5, side=RIGHT)
 
     button_users = Button(root, text="Listar usuarios", command=lambda : List_users(client_socket))
